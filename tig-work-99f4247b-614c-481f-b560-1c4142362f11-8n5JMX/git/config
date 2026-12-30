@@ -1,0 +1,19 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	hooksPath = /Users/ryunho/Desktop/ryunho/tig-work-99f4247b-614c-481f-b560-1c4142362f11-8n5JMX/no-hooks
+	fsmonitor = false
+	autocrlf = false
+	safecrlf = false
+[commit]
+	gpgsign = false
+[gc]
+	auto = 0
+[remote "origin"]
+	url = https://github.com/rhkim00/paper_survey-tig-20261227-0648-f0eb8a.git
+	fetch = +refs/heads/main:refs/remotes/origin/main
+[user]
+	name = Tokenisgold worker
+	email = worker@tokenisgold.invalid
